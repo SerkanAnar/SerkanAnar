@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Serkan👋</h1>
-<h3 align="center">I am a MSc engineering graduate in Computer Science at KTH, Royal Institute of Technology.</h3>
+<h3 align="center">I hold an MSc in Computer Science from KTH Royal Institute of Technology.</h3>
 
 - 🌱 I’m currently learning **Anomaly Detection**
 
